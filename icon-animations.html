@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Icon Animation Examples</title>
+
+<!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 40px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+.icon-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 40px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.icon-box {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.icon-box i {
+    font-size: 48px;
+    cursor: pointer;
+}
+
+/* 1. Pulse */
+.pulse {
+    color: #ff6600;
+}
+.pulse:hover {
+    animation: pulse 0.8s infinite;
+}
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* 2. Rotate */
+.rotate {
+    color: #007bff;
+    animation: rotate 2s linear infinite;
+}
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* 3. Bounce */
+.bounce {
+    color: #28a745;
+}
+.bounce:hover {
+    animation: bounce 0.6s;
+}
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    30% { transform: translateY(-15px); }
+    50% { transform: translateY(0); }
+    70% { transform: translateY(-8px); }
+    100% { transform: translateY(0); }
+}
+
+/* 4. Glow */
+.glow {
+    color: #ff0000;
+}
+.glow:hover {
+    text-shadow: 0 0 10px #ff0000, 0 0 20px #ff6666;
+}
+
+/* 5. Shake */
+.shake {
+    color: #dc3545;
+}
+.shake:hover {
+    animation: shake 0.4s;
+}
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
+
+/* Labels */
+.label {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<h1>HTML Icon Animation Examples</h1>
+
+<div class="icon-container">
+
+    <div class="icon-box">
+        <i class="fa-solid fa-heart pulse"></i>
+        <div class="label">Pulse (Hover)</div>
+    </div>
+
+    <div class="icon-box">
+        <i class="fa-solid fa-gear rotate"></i>
+        <div class="label">Rotate (Auto)</div>
+    </div>
+
+    <div class="icon-box">
+        <i class="fa-solid fa-arrow-up bounce"></i>
+        <div class="label">Bounce (Hover)</div>
+    </div>
+
+    <div class="icon-box">
+        <i class="fa-solid fa-bell glow"></i>
+        <div class="label">Glow (Hover)</div>
+    </div>
+
+    <div class="icon-box">
+        <i class="fa-solid fa-triangle-exclamation shake"></i>
+        <div class="label">Shake (Hover)</div>
+    </div>
+
+</div>
+
+</body>
+</html>
